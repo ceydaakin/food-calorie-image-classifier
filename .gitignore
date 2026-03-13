@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models and weights
+models/
+*.h5
+*.keras
+*.tflite
+*.pb
+saved_model/
+
+# Data (large files)
+data/food_images/
+data/food-101/
+data/food-101.tar.gz
+*.tar.gz
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+tensorboard_logs/
+
+# Streamlit
+.streamlit/
+
+# Environment variables
+.env
+.env.local

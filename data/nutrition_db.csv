@@ -1,0 +1,106 @@
+food_class,food_name_display,serving_size,serving_weight_g,calories,protein_g,carbs_g,fat_g,fiber_g
+pizza,Pizza (Cheese),1 slice,107,285,12.2,35.6,10.4,2.5
+hamburger,Hamburger,1 burger,226,354,20.0,29.0,17.0,1.3
+sushi,Sushi (Assorted),6 pieces,180,200,9.0,38.0,1.0,0.5
+salad,Caesar Salad,1 bowl,220,180,8.0,12.0,12.0,3.0
+ice_cream,Ice Cream (Vanilla),1 cup,132,207,3.5,23.6,11.0,0.7
+steak,Grilled Steak,6 oz,170,271,26.0,0.0,18.0,0.0
+pasta,Spaghetti with Sauce,1 cup,248,220,8.1,43.2,1.3,2.5
+soup,Chicken Noodle Soup,1 cup,245,62,3.1,7.1,2.4,0.5
+bread,White Bread,1 slice,30,79,2.7,14.7,1.0,0.6
+cake,Chocolate Cake,1 slice,95,352,5.0,50.7,14.3,1.8
+apple_pie,Apple Pie,1 slice,155,296,2.4,43.0,13.6,1.9
+baby_back_ribs,Baby Back Ribs,6 ribs,198,450,33.0,0.0,34.0,0.0
+baklava,Baklava,1 piece,78,334,5.0,29.0,23.0,1.3
+beef_carpaccio,Beef Carpaccio,4 oz,113,150,16.0,1.0,9.0,0.0
+beef_tartare,Beef Tartare,4 oz,113,160,15.0,2.0,10.0,0.0
+beet_salad,Beet Salad,1 cup,170,90,2.0,13.0,3.5,3.7
+beignets,Beignets,3 pieces,90,289,5.0,35.0,14.0,0.9
+bibimbap,Bibimbap,1 bowl,400,490,22.0,72.0,12.0,4.0
+bread_pudding,Bread Pudding,1 cup,220,310,8.0,46.0,10.0,0.6
+breakfast_burrito,Breakfast Burrito,1 burrito,220,305,13.0,29.0,15.0,2.0
+bruschetta,Bruschetta,2 pieces,120,140,4.0,18.0,6.0,1.2
+caesar_salad,Caesar Salad,1 bowl,220,180,8.0,12.0,12.0,3.0
+cannoli,Cannoli,1 piece,84,226,5.4,25.7,11.4,0.5
+caprese_salad,Caprese Salad,1 plate,220,250,14.0,6.0,18.0,1.0
+carrot_cake,Carrot Cake,1 slice,110,415,5.0,52.0,21.0,1.5
+ceviche,Ceviche,1 cup,180,130,14.0,10.0,4.0,1.5
+cheesecake,Cheesecake,1 slice,125,401,7.0,31.0,28.0,0.3
+chicken_curry,Chicken Curry,1 cup,240,240,19.0,12.0,13.0,2.0
+chicken_quesadilla,Chicken Quesadilla,1 quesadilla,183,330,20.0,28.0,15.0,1.5
+chicken_wings,Chicken Wings,6 wings,180,430,30.0,0.0,33.0,0.0
+chocolate_cake,Chocolate Cake,1 slice,95,352,5.0,50.7,14.3,1.8
+chocolate_mousse,Chocolate Mousse,1 cup,160,290,5.0,33.0,16.0,1.5
+churros,Churros,3 pieces,90,310,3.5,37.0,16.0,0.8
+clam_chowder,Clam Chowder,1 cup,248,201,10.0,17.0,10.0,0.8
+club_sandwich,Club Sandwich,1 sandwich,315,400,29.0,34.0,16.0,2.0
+crab_cakes,Crab Cakes,2 cakes,120,240,17.0,10.0,14.0,0.4
+creme_brulee,Creme Brulee,1 ramekin,140,305,4.3,32.0,18.0,0.0
+croque_madame,Croque Madame,1 sandwich,250,520,26.0,33.0,30.0,1.5
+cup_cakes,Cupcakes,1 cupcake,75,305,3.0,42.0,14.0,0.5
+deviled_eggs,Deviled Eggs,2 halves,62,126,5.4,0.7,11.4,0.0
+donuts,Donuts,1 donut,60,269,3.5,31.0,15.0,0.7
+dumplings,Dumplings (Pork),6 pieces,150,250,10.0,28.0,10.0,1.0
+edamame,Edamame,1 cup,155,188,18.5,13.8,8.0,8.1
+eggs_benedict,Eggs Benedict,1 serving,240,400,19.0,23.0,26.0,0.8
+escargots,Escargots,6 pieces,120,170,16.0,2.0,10.0,0.0
+falafel,Falafel,4 pieces,68,224,8.0,22.0,12.0,3.0
+filet_mignon,Filet Mignon,6 oz,170,310,30.0,0.0,20.0,0.0
+fish_and_chips,Fish and Chips,1 serving,350,585,23.0,50.0,32.0,3.5
+foie_gras,Foie Gras,2 oz,57,246,5.8,2.4,24.0,0.0
+french_fries,French Fries,medium,117,365,4.0,44.0,17.0,4.0
+french_onion_soup,French Onion Soup,1 bowl,350,310,13.0,27.0,16.0,2.0
+french_toast,French Toast,2 slices,130,290,8.0,32.0,14.0,0.8
+fried_calamari,Fried Calamari,1 cup,140,275,14.0,17.0,16.0,0.6
+fried_rice,Fried Rice,1 cup,200,238,5.5,35.0,8.5,1.0
+frozen_yogurt,Frozen Yogurt,1 cup,174,221,5.2,37.6,6.3,0.0
+garlic_bread,Garlic Bread,2 slices,56,206,4.0,24.0,10.0,1.0
+gnocchi,Gnocchi,1 cup,190,250,6.0,48.0,3.5,2.0
+greek_salad,Greek Salad,1 bowl,260,210,6.0,10.0,16.0,3.0
+grilled_cheese_sandwich,Grilled Cheese Sandwich,1 sandwich,120,366,14.0,28.0,22.0,1.0
+grilled_salmon,Grilled Salmon,6 oz,170,350,34.0,0.0,22.0,0.0
+guacamole,Guacamole,0.5 cup,115,170,2.0,9.0,15.0,7.0
+gyoza,Gyoza,6 pieces,150,250,10.0,28.0,10.0,1.0
+hot_and_sour_soup,Hot and Sour Soup,1 cup,244,91,5.0,10.0,3.0,1.0
+hot_dog,Hot Dog,1 hot dog,175,290,10.0,24.0,17.0,0.8
+huevos_rancheros,Huevos Rancheros,1 serving,300,360,16.0,30.0,18.0,6.0
+hummus,Hummus,0.5 cup,123,218,6.0,20.0,13.0,4.0
+lasagna,Lasagna,1 piece,250,336,18.0,30.0,14.0,2.5
+lobster_bisque,Lobster Bisque,1 cup,248,274,10.0,15.0,19.0,0.5
+lobster_roll_sandwich,Lobster Roll,1 roll,200,290,20.0,25.0,12.0,1.0
+macaroni_and_cheese,Mac and Cheese,1 cup,200,310,12.0,32.0,14.0,1.2
+macarons,Macarons,3 pieces,54,210,3.0,30.0,9.0,0.5
+miso_soup,Miso Soup,1 cup,240,66,4.8,8.2,2.0,1.0
+mussels,Mussels,1 cup,150,172,24.0,7.4,4.5,0.0
+nachos,Nachos,1 serving,195,346,9.0,36.0,19.0,3.5
+omelette,Omelette (Cheese),1 omelette,180,310,21.0,2.0,24.0,0.0
+onion_rings,Onion Rings,8 rings,120,276,3.7,31.3,15.5,1.2
+oysters,Oysters (Raw),6 pieces,84,57,6.0,3.3,1.6,0.0
+pad_thai,Pad Thai,1 plate,300,370,14.0,52.0,12.0,2.0
+paella,Paella,1 cup,250,320,18.0,38.0,10.0,1.5
+pancakes,Pancakes,3 pancakes,114,280,6.0,40.0,10.0,1.0
+panna_cotta,Panna Cotta,1 serving,130,290,3.0,28.0,18.0,0.0
+peking_duck,Peking Duck,3 oz,85,227,16.0,5.0,16.0,0.0
+pho,Pho,1 bowl,600,350,22.0,42.0,8.0,1.5
+pork_chop,Pork Chop,6 oz,170,290,27.0,0.0,19.0,0.0
+poutine,Poutine,1 serving,350,510,14.0,50.0,28.0,4.0
+prime_rib,Prime Rib,6 oz,170,400,28.0,0.0,31.0,0.0
+pulled_pork_sandwich,Pulled Pork Sandwich,1 sandwich,280,430,25.0,38.0,18.0,1.5
+ramen,Ramen,1 bowl,480,436,17.0,55.0,16.0,2.0
+ravioli,Ravioli (Cheese),1 cup,250,280,12.0,38.0,8.0,2.0
+red_velvet_cake,Red Velvet Cake,1 slice,110,410,5.0,48.0,22.0,0.8
+risotto,Risotto,1 cup,240,290,7.0,42.0,10.0,1.0
+samosa,Samosa,2 pieces,100,262,5.0,28.0,14.0,2.0
+sashimi,Sashimi,6 pieces,180,180,28.0,0.0,7.0,0.0
+scallops,Scallops (Seared),4 oz,113,130,20.0,5.0,3.0,0.0
+seaweed_salad,Seaweed Salad,1 cup,100,70,2.0,9.0,3.0,1.5
+shrimp_and_grits,Shrimp and Grits,1 serving,350,380,22.0,30.0,18.0,1.5
+spaghetti_bolognese,Spaghetti Bolognese,1 plate,350,390,20.0,48.0,12.0,3.5
+spaghetti_carbonara,Spaghetti Carbonara,1 plate,350,440,18.0,50.0,18.0,2.0
+spring_rolls,Spring Rolls,3 rolls,120,180,5.0,22.0,8.0,1.5
+strawberry_shortcake,Strawberry Shortcake,1 serving,175,345,4.0,48.0,15.0,2.0
+tacos,Tacos (Beef),2 tacos,170,340,17.0,24.0,18.0,3.0
+takoyaki,Takoyaki,6 pieces,180,280,10.0,30.0,12.0,0.5
+tiramisu,Tiramisu,1 slice,150,370,5.0,36.0,22.0,0.3
+tuna_tartare,Tuna Tartare,4 oz,113,140,22.0,1.0,5.0,0.0
+waffles,Waffles,2 waffles,150,380,8.0,48.0,17.0,1.2
